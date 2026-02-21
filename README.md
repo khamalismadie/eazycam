@@ -50,7 +50,7 @@ open dist/build/EazyCam-1.0.0.dmg
 #### From Source
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/eazycam.git
+git clone https://github.com/khamalismadie/eazycam.git
 cd eazycam
 
 # Install dependencies
